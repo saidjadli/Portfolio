@@ -27,3 +27,14 @@ ts-debug.log*
 
 # vercel
 .vercel
+
+
+
+
+.vscode
+
+
+public/resume/*
+
+!public/resume/said_jadli_CV.pdf
+!public/resume/said_jadli_CV_fr.pdf
